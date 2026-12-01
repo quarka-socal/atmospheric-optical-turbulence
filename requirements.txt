@@ -1,0 +1,4 @@
+numpy
+scipy
+matplotlib
+mpmath  # yalnızca doğrulama testleri için / only for the verification tests
