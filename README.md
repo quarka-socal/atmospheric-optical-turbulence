@@ -6,6 +6,9 @@
 
 **[Türkçe](#türkçe) · [English](#english)**
 
+▶ **Simülatörü çevrimiçi aç / Open the simulator online:**
+<https://quarka-socal.github.io/atmospheric-optical-turbulence/>
+
 ---
 
 ## Türkçe
@@ -76,7 +79,8 @@ karşılaştırmalar. Python 3.12, NumPy 2.5, SciPy 1.18 ile her iki sürümde *
 
 ### Simülatör
 
-`Atmosferik_Lazer_Yayılımı_Simülatörü.html` dosyasını tarayıcıda açmanız yeterlidir. Python kodunun hesap
+Çevrimiçi: **<https://quarka-socal.github.io/atmospheric-optical-turbulence/>** — ya da
+`Atmosferik_Lazer_Yayılımı_Simülatörü.html` dosyasını indirip tarayıcıda açın. Python kodunun hesap
 motorunun tarayıcıdaki birebir karşılığıdır: menzil boyunca güç yoğunluğu ve çalkantı, hedef düzleminde anlık
 ışınım canlandırması ve eğrilerin arkasındaki fizik. Arayüz Türkçe ve İngilizce kullanılabilir. D3 ve yazı
 tiplerini internetten yüklediği için ilk açılışta bağlantı gerekir.
@@ -165,7 +169,8 @@ integrals. With Python 3.12, NumPy 2.5 and SciPy 1.18, **95/95 pass** in both ve
 
 ### Simulator
 
-Open `Atmosferik_Lazer_Yayılımı_Simülatörü.html` in a browser. It is a one-to-one browser port of the Python
+Online: **<https://quarka-socal.github.io/atmospheric-optical-turbulence/>** — or download
+`Atmosferik_Lazer_Yayılımı_Simülatörü.html` and open it in a browser. It is a one-to-one browser port of the Python
 calculation engine: power density and scintillation along the range, an animation of the instantaneous
 irradiance in the target plane, and the physics behind the curves. The UI is available in Turkish and English.
 It loads D3 and web fonts from the internet, so the first load needs a connection.
